@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-Версия B
-=======
+ HEAD
+Версия В
 Версия A
->>>>>>> feature/conflict-a
+feature/conflict-a
